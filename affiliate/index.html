@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>@cutiecharmyy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFCF7;
+      --text: #000000;
+      --border: #e6e3de;
+    }
+
+    body {
+      font-family: 'Jua', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding-top: 90px;
+    }
+
+    /* ✨ Glass Header */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      backdrop-filter: blur(8px) saturate(160%);
+      background-color: rgba(255, 252, 247, 0.75);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 18px 0;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+      z-index: 10;
+    }
+
+    #search {
+      display: block;
+      width: 90%;
+      max-width: 500px;
+      margin: 25px auto;
+      padding: 12px 16px;
+      font-size: 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      background: #fff;
+      color: var(--text);
+      transition: all 0.3s ease;
+    }
+
+    #search:focus {
+      outline: none;
+      border-color: rgba(0, 0, 0, 0.2);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .links {
+      max-width: 620px;
+      margin: 30px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 0 16px;
+    }
+
+    /* 🌸 Item Cards */
+    .link-item {
+      background: #fff;
+      padding: 18px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.35s ease;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .link-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+      background: #fff;
+      /* keep same color */
+    }
+
+    .link-item .title {
+      color: var(--text);
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .link-item small {
+      display: block;
+      color: #444;
+      margin-top: 5px;
+      font-size: 15px;
+    }
+
+    footer {
+      text-align: center;
+      margin: 50px 0 30px;
+      color: #777;
+      font-size: 13px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background-color: #000;
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background-color: var(--bg);
+    }
+
+    @media (max-width: 600px) {
+      header {
+        font-size: 20px;
+        padding: 14px 0;
+      }
+
+      #search {
+        font-size: 15px;
+        padding: 10px 12px;
+      }
+
+      .link-item {
+        padding: 14px 16px;
+      }
+
+      .link-item .title {
+        font-size: 16px;
+      }
+
+      .link-item small {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>@cutiecharmyy</header>
+
+  <input type="text" id="search" placeholder="Search code or category...">
+
+  <div class="links" id="linkList">
+    <div class="link-item" data-url="https://s.shopee.co.id/7plE54GDZu">
+      <p class="title">🌸 F9D3A – 39rb</p>
+      <small>Category: Bracelet</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/1VrAXe3waS">
+      <p class="title">💖 Q7T0L – 12rb</p>
+      <small>Category: Scrunchie</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/60JZu3w25h">
+      <p class="title">🌼 M1X4E – 5rb</p>
+      <small>Category: Scrunchie</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/9fCsGvRiCm">
+      <p class="title">💐 L7E2W – 8rb</p>
+      <small>Category: Keychain</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/4foCJutIQ4">
+      <p class="title">🌷 Z2H6N – 23rb</p>
+      <small>Category: Bracelet</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/7plE5rIhLU">
+      <p class="title">🩷 A4P9T – 27rb</p>
+      <small>Category: Bracelet</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/gI3YnY0hY">
+      <p class="title">🌸 V3K1Y – 33rb</p>
+      <small>Category: Bracelet</small>
+    </div>
+
+    <div class="link-item" data-url="https://s.shopee.co.id/2LQHXvYVPD">
+      <p class="title">💞 R5C8B – 29rb</p>
+      <small>Category: Bracelet</small>
+    </div>
+  </div>
+
+  <footer>
+    ✿ curated by <strong>@cutiecharmyy</strong> ✿
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('search');
+    const links = document.querySelectorAll('.link-item');
+
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.toLowerCase();
+      links.forEach(link => {
+        const text = link.textContent.toLowerCase();
+        link.style.display = text.includes(q) ? '' : 'none';
+      });
+    });
+
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        const url = link.getAttribute('data-url');
+        if (url) window.open(url, '_blank');
+      });
+    });
+  </script>
+
+</body>
+
+</html>
